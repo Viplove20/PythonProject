@@ -1,0 +1,1 @@
+{"type": "AssistantAgentState", "version": "1.0.0", "llm_context": {"messages": [{"content": "My favourite colour is blue.", "source": "user", "type": "UserMessage"}, {"content": "\ud83d\ude42 Understood, I'll keep that in mind. Is there anything specific you'd like to know or talk about related to blue?", "thought": null, "source": "HelperAgent", "type": "AssistantMessage"}]}}
